@@ -16,6 +16,10 @@ npm.cmd run build
 
 Das Verzeichnis `dist/` enthält die vollständige Website und wird bei jedem Build neu erzeugt. Für die spätere Veröffentlichung den Inhalt von `dist/` auf einen statischen Webhost übertragen. Die bestehenden deutschen Einstiegspfade wie `/leistungen.html` und `/galerie.html` sind vorhanden. Die Produktionsdomain für Canonicals und Sitemap steht in `src/content/office.mjs`.
 
+## GitHub Pages
+
+Die [öffentliche Vorschau](https://ruslanlomaka.github.io/demidko-website/) wird aus dem Stammverzeichnis des Branches `codex/pages` veröffentlicht. Für einen neuen Stand `DEMIDKO_SITE_URL` beim Build auf die Vorschau-URL setzen und den Inhalt von `dist/` auf diesem Branch veröffentlichen. Die Datei `.nojekyll` dort beibehalten, damit GitHub Pages die HTML-Dateien direkt ausliefert. Der Quellcode liegt auf `main`.
+
 ## Aufbau
 
 | Ort | Inhalt |

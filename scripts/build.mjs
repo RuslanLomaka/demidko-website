@@ -10,6 +10,11 @@ import * as pages from "../src/templates/pages.mjs";
 const root = fileURLToPath(new URL("..", import.meta.url));
 const out = resolve(root, "dist");
 const assets = resolve(root, "public");
+const siteBase = new URL(process.env.DEMIDKO_SITE_URL ?? office.origin);
+if (!["http:", "https:"].includes(siteBase.protocol) || siteBase.username || siteBase.password || siteBase.search || siteBase.hash) {
+  throw new Error("DEMIDKO_SITE_URL must be an HTTP(S) base URL without credentials, a query, or a fragment.");
+}
+if (!siteBase.pathname.endsWith("/")) siteBase.pathname += "/";
 const copy = { de, en };
 const projects = JSON.parse(await readFile(new URL("../src/content/projects.json", import.meta.url), "utf8"));
 const fileNamePattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -26,7 +31,7 @@ function routePath(lang, page, slug) {
 
 function canonical(lang, page, slug) {
   const path = routePath(lang, page, slug);
-  return `${office.origin}/${page === "home" ? path.replace(/index\.html$/, "") : path}`;
+  return new URL(page === "home" ? path.replace(/index\.html$/, "") : path, siteBase).href;
 }
 
 function context(lang, page, entry) {
@@ -37,6 +42,7 @@ function context(lang, page, entry) {
     lang, other, page, entry, projects, copy: copy[lang], path,
     route: (key, slug) => relative(routePath(lang, key, slug)),
     asset: (asset) => relative(`assets/${asset}`),
+    absoluteAsset: (asset) => new URL(`assets/${asset}`, siteBase).href,
     alternate: relative(routePath(other, page, entry?.slug)),
     absolute: (language) => canonical(language, page, entry?.slug),
   };
@@ -118,5 +124,5 @@ for (const lang of Object.keys(routes)) {
 }
 
 await writeFile(join(out, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${sitemap.join("\n")}\n</urlset>\n`);
-await writeFile(join(out, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${office.origin}/sitemap.xml\n`);
+await writeFile(join(out, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${new URL("sitemap.xml", siteBase).href}\n`);
 console.log(`Built ${sitemap.length} pages in ${out}`);

@@ -126,7 +126,7 @@ export function document(ctx, { title, description, body }) {
   <meta property="og:title" content="${fullTitle}">
   <meta property="og:description" content="${metadata}">
   <meta property="og:url" content="${canonical}">
-  <meta property="og:image" content="${office.origin}/assets/images/${shareImage.name}-${shareWidth}.webp">
+  <meta property="og:image" content="${escape(ctx.absoluteAsset(`images/${shareImage.name}-${shareWidth}.webp`))}">
   <meta property="og:image:width" content="${shareWidth}">
   <meta property="og:image:height" content="${shareImage.height}">
   <meta property="og:image:alt" content="${escape(shareAlt)}">
