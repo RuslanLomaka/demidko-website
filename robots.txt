@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ruslanlomaka.github.io/demidko-website/sitemap.xml
