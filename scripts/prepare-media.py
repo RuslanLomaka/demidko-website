@@ -49,26 +49,6 @@ def extract_images(pdf, scratch, coil_photo):
         with Image.open(coil_photo) as photo:
             save(ImageOps.exif_transpose(photo).convert("RGB"), "coilkipper", (640, 1100))
 
-    # Match the inner TrimBox edges. The duplicated material outside the
-    # TrimBox is print bleed and would widen the orange piece along the seam.
-    left = crop(page(8), (705, 344, 1160.65, 1309))
-    right = crop(page(9), (16.35, 344, 472, 1309))
-    mark = Image.new("RGB", (left.width + right.width, left.height), "white")
-    mark.paste(left, (0, 0))
-    mark.paste(right, (left.width, 0))
-    save(mark, "bildmarke", (560, 960), 91)
-
-    # The PDF also includes a small flat variant, suitable for the favicon.
-    icon = crop(cover, (185, 1542, 222, 1581)).convert("RGBA")
-    for y in range(icon.height):
-        for x in range(icon.width):
-            red, green, blue, _ = icon.getpixel((x, y))
-            if min(red, green, blue) > 227 and max(red, green, blue) - min(red, green, blue) < 27:
-                icon.putpixel((x, y), (0, 0, 0, 0))
-    icon = ImageOps.pad(icon, (64, 64), color=(0, 0, 0, 0))
-    icon.save(OUTPUT / "signet.png", optimize=True)
-    icon.resize((32, 32), Image.Resampling.LANCZOS).save(OUTPUT / "favicon.png", optimize=True)
-
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)

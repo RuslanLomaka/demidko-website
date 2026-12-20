@@ -28,8 +28,6 @@ export default {
     projectIntro: "A closer look at metal processing, materials handling and industrial automation.",
     aboutTitle: "Test ideas early.",
     aboutIntro: "We compare alternative designs, simulate critical functions and agree the implementation with you.",
-    brandAlt: "Reconstructed three-dimensional mark with a copper-coloured top and two blue pieces",
-    brandCaption: "Reconstructed mark from the KBD company profile",
   },
   services: {
     kicker: "Services",
@@ -96,7 +94,7 @@ export default {
   },
   legal: {
     provider: "Website provider", tax: "VAT identification number",
-    images: "Image credits", imagesCopy: "Machinery photographs, technical images and the KBD mark are from the 2016 KBD Engineering GmbH company profile and the Ingenieurbüro Demidko project gallery. Individual project pages indicate the image source.",
+    images: "Image credits", imagesCopy: "Images are from the 2016 KBD Engineering GmbH company profile and the Ingenieurbüro Demidko project gallery. Individual project pages indicate the image source.",
     privacy: [
       ["Controller", "The controller for this website is the engineering practice of Alexander Demidko. Contact details are below."],
       ["Website hosting", "When you open a page, the hosting service processes technical connection data such as your IP address, the request time and the page requested to deliver the site and keep it operational. The website itself sets no cookies and loads no third-party analytics, maps or fonts."],

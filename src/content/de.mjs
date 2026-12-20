@@ -28,8 +28,6 @@ export default {
     projectIntro: "Einblicke in Aufgaben aus der Metallverarbeitung, der Intralogistik und der industriellen Automatisierung.",
     aboutTitle: "Technik früh durchdenken.",
     aboutIntro: "Wir vergleichen Lösungsvarianten, prüfen kritische Funktionen in der Simulation und stimmen die Umsetzung mit Ihnen ab.",
-    brandAlt: "Zusammengesetzte räumliche Bildmarke mit kupferfarbener Oberseite und zwei blauen Teilen",
-    brandCaption: "Rekonstruktion der Bildmarke aus dem KBD-Unternehmensprofil",
   },
   services: {
     kicker: "Leistungen",
@@ -96,7 +94,7 @@ export default {
   },
   legal: {
     provider: "Anbieter", tax: "Umsatzsteuer-Identifikationsnummer",
-    images: "Bildnachweise", imagesCopy: "Maschinenaufnahmen, technische Darstellungen und die KBD-Bildmarke stammen aus dem Unternehmensprofil der KBD Engineering GmbH (2016) und der Projektgalerie des Ingenieurbüros Demidko. Die Bildquelle ist beim jeweiligen Projekt angegeben.",
+    images: "Bildnachweise", imagesCopy: "Das Bildmaterial stammt aus dem Unternehmensprofil der KBD Engineering GmbH (2016) und der Projektgalerie des Ingenieurbüros Demidko. Die Bildquelle ist beim jeweiligen Projekt angegeben.",
     privacy: [
       ["Verantwortlicher", "Verantwortlich für diese Website ist das Ingenieurbüro von Dipl.-Ing. Alexander Demidko. Die Kontaktdaten finden Sie unten."],
       ["Bereitstellung der Website", "Beim Aufruf verarbeitet der Hostingdienst technische Verbindungsdaten, etwa IP-Adresse, Zeitpunkt und angeforderte Seite, um die Website auszuliefern und den Betrieb zu sichern. Die Website selbst setzt keine Cookies und lädt keine Analyse-, Karten- oder Schriftinhalte von Drittanbietern."],

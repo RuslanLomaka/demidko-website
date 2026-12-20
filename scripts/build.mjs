@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { cp, lstat, mkdir, readFile, rm, stat, writeFile } from "node:fs/promises";
 import { dirname, join, posix, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -10,6 +11,7 @@ import * as pages from "../src/templates/pages.mjs";
 const root = fileURLToPath(new URL("..", import.meta.url));
 const out = resolve(root, "dist");
 const assets = resolve(root, "public");
+const stylesheet = "css/site.css";
 const siteBase = new URL(process.env.DEMIDKO_SITE_URL ?? office.origin);
 if (!["http:", "https:"].includes(siteBase.protocol) || siteBase.username || siteBase.password || siteBase.search || siteBase.hash) {
   throw new Error("DEMIDKO_SITE_URL must be an HTTP(S) base URL without credentials, a query, or a fragment.");
@@ -43,6 +45,7 @@ function context(lang, page, entry) {
     route: (key, slug) => relative(routePath(lang, key, slug)),
     asset: (asset) => relative(`assets/${asset}`),
     absoluteAsset: (asset) => new URL(`assets/${asset}`, siteBase).href,
+    stylesheet: `${relative(`assets/${stylesheet}`)}?v=${stylesheetVersion}`,
     alternate: relative(routePath(other, page, entry?.slug)),
     absolute: (language) => canonical(language, page, entry?.slug),
   };
@@ -95,8 +98,11 @@ async function validateProjects() {
 await Promise.all([
   validateProjects(),
   ...Object.entries(media).map(([label, image]) => validateImage(image, label)),
-  ...["css/site.css", "js/navigation.js", "fonts/jost-latin.woff2", "fonts/OFL-Jost.txt", "images/favicon.png", "images/signet.png"].map(validateAsset),
+  ...[stylesheet, "js/navigation.js", "fonts/jost-latin.woff2", "fonts/OFL-Jost.txt", "images/signet.svg"].map(validateAsset),
 ]);
+const stylesheetVersion = createHash("sha256")
+  .update(await readFile(join(assets, "assets", stylesheet)))
+  .digest("hex").slice(0, 12);
 const outputDirectory = await lstat(out).catch((error) => {
   if (error.code !== "ENOENT") throw error;
 });

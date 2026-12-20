@@ -34,7 +34,7 @@ export function address() {
 
 function brand(ctx) {
   return `<a class="brand" href="${ctx.route("home")}">
-    <img src="${ctx.asset("images/signet.png")}" alt="" width="42" height="42">
+    <img src="${ctx.asset("images/signet.svg")}" alt="" width="42" height="44">
     <span><span class="brand__type">Ingenieurbüro</span><strong>Demidko</strong></span>
   </a>`;
 }
@@ -116,7 +116,8 @@ export function document(ctx, { title, description, body }) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${fullTitle}</title>
   <meta name="description" content="${metadata}">
-  <meta name="theme-color" content="#f6f7f5">
+  <meta name="theme-color" content="#f6f7f5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111c23" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="${canonical}">
   <link rel="alternate" hreflang="de" href="${escape(ctx.absolute("de"))}">
   <link rel="alternate" hreflang="en" href="${escape(ctx.absolute("en"))}">
@@ -130,9 +131,9 @@ export function document(ctx, { title, description, body }) {
   <meta property="og:image:width" content="${shareWidth}">
   <meta property="og:image:height" content="${shareImage.height}">
   <meta property="og:image:alt" content="${escape(shareAlt)}">
-  <link rel="icon" type="image/png" sizes="32x32" href="${ctx.asset("images/favicon.png")}">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="${ctx.asset("images/signet.svg")}">
   <link rel="preload" href="${ctx.asset("fonts/jost-latin.woff2")}" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="${ctx.asset("css/site.css")}">
+  <link rel="stylesheet" href="${ctx.stylesheet}">
   <script src="${ctx.asset("js/navigation.js")}" defer></script>
 </head>
 <body>

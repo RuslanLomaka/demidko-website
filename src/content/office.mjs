@@ -14,7 +14,6 @@ export const office = {
 
 export const media = {
   hero: { name: "anlage", widths: [720, 1440], height: 1066 },
-  brand: { name: "bildmarke", widths: [560, 960], height: 1016 },
   office: { name: "werkhalle", widths: [640, 1050], height: 897 },
   simulation: { name: "fem", widths: [640, 900], height: 582 },
 };

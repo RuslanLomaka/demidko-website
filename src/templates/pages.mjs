@@ -38,14 +38,6 @@ function projectGrid(ctx, projects, heading = "h3") {
   }).join("\n")}</div>`;
 }
 
-function brandPanel(ctx) {
-  const { home } = ctx.copy;
-  return `<figure class="brand-panel">
-    <div class="brand-panel__art">${picture(ctx, media.brand, home.brandAlt, { sizes: "(max-width: 43rem) 49vw, (max-width: 90rem) 23vw, 330px" })}</div>
-    <figcaption>${e(home.brandCaption)}</figcaption>
-  </figure>`;
-}
-
 export function home(ctx) {
   const { home: copy, labels, services } = ctx.copy;
   const cards = services.items.map((service) => `<article class="service-card">
@@ -86,7 +78,9 @@ export function home(ctx) {
   </section>
   <section class="section section--studio" aria-labelledby="office-heading">
     <div class="shell studio-grid">
-      ${brandPanel(ctx)}
+      <div class="studio-mark" aria-hidden="true">
+        <img class="studio-mark__image" src="${ctx.asset("images/signet.svg")}" alt="" width="112" height="118" loading="lazy" decoding="async">
+      </div>
       <div>
         ${kicker(labels.about)}
         <h2 id="office-heading">${e(copy.aboutTitle)}</h2>

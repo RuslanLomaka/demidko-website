@@ -35,7 +35,7 @@ Ein neuer Eintrag in `projects.json` erzeugt je eine deutsche und englische Deta
 
 ## Quellen und Veröffentlichung
 
-Die [ursprüngliche Website](https://ingenieure-koeln.com/index.html), ihre [Leistungsübersicht](https://ingenieure-koeln.com/leistungen.html) und [Projektgalerie](https://ingenieure-koeln.com/galerie.html) liefern die Angaben zum heutigen Büro, zum Angebot und zum Coilkipper. Das KBD-Unternehmensprofil von 2016 liefert die übrigen Bilder und die Entwicklungsbeispiele. Die große Bildmarke ist aus den Innenseiten 8 und 9 am Beschnitt zusammengesetzt. Das kleine Signet stammt vom Titelblatt. Die Original-PDF wird lokal als Quelle für `scripts/prepare-media.py` verwendet. Zum optionalen Wiederaufbereiten sind Python, Pillow und Poppler nötig.
+Die [ursprüngliche Website](https://ingenieure-koeln.com/index.html), ihre [Leistungsübersicht](https://ingenieure-koeln.com/leistungen.html) und [Projektgalerie](https://ingenieure-koeln.com/galerie.html) liefern die Angaben zum heutigen Büro, zum Angebot und zum Coilkipper. Das KBD-Unternehmensprofil von 2016 liefert die übrigen Bilder, die Entwicklungsbeispiele und die Vorlage für das SVG-Signet. Die Original-PDF wird lokal als Quelle für `scripts/prepare-media.py` verwendet. Zum optionalen Wiederaufbereiten sind Python, Pillow und Poppler nötig.
 
 Das Layout greift die große Projektfotografie und das klare Raster des [sbp-Relaunchs](https://yearning.de/projekt/sbp-website-relaunch/) und die kompakte B2B-Leistungsnavigation des [Bremetz-Entwurfs](https://foldnow.studio/en/project/bremetz-industrial-website/) auf. Die PDF nutzt DTL Nobel T. Die Website verwendet den geometrisch verwandten freien Jost, lokal eingebunden mit der mitgelieferten SIL Open Font License.
 
