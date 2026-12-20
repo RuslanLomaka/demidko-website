@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "materialhandling",
+    "image": { "name": "coilkipper", "widths": [640, 1100], "height": 1010 },
+    "source": { "de": "Projektgalerie Ingenieurbüro Demidko", "en": "Ingenieurbüro Demidko project gallery" },
+    "service": "automatisierung",
+    "de": {
+      "category": "Intralogistik",
+      "title": "Coils kippen und positionieren",
+      "summary": "Ein Coilkipper bringt gewickelte Metallbänder in die Lage für den nächsten Fertigungsschritt.",
+      "alt": "Gelber Coilkipper mit einem waagerecht aufliegenden Metallcoil",
+      "caption": "Coilkipper für die Handhabung von Metallbändern",
+      "context": "In der Metallverarbeitung müssen Werkstücke zwischen Fertigungsschritten transportiert, aufgenommen und positioniert werden. Gewicht, Geometrie und Taktzeit bestimmen, wie Übergaben und Puffer ausgelegt werden.",
+      "approach": "Ein Coilkipper bringt Metallbänder für den nächsten Arbeitsschritt in die benötigte Lage. Je nach Werkstück kommen weitere Baugruppen wie Bolzentransporte oder Rollgänge mit Hub- und Zentriervorrichtung zum Einsatz. Die Übergabepunkte werden auf den vorhandenen Ablauf abgestimmt."
+    },
+    "en": {
+      "category": "Intralogistics",
+      "title": "Tilting and positioning coils",
+      "summary": "Coil tilting equipment moves coiled metal strip into position for the next production step.",
+      "alt": "Yellow coil tilting unit holding a horizontal metal coil",
+      "caption": "Coil tilting equipment for metal strip handling",
+      "context": "In metal processing, workpieces must be transferred and positioned between production steps. Weight, geometry and cycle time determine the design of transfer stations and buffers.",
+      "approach": "A coil tilter moves a metal coil into the orientation required for the next operation. Other workpieces call for equipment such as billet conveyors or roller conveyors with lifting and centring equipment. Transfer points are matched to the existing process."
+    }
+  },
+  {
+    "slug": "waermebehandlung",
+    "image": { "name": "induktion", "widths": [640, 900], "height": 524 },
+    "source": { "de": "KBD-Unternehmensprofil, 2016", "en": "KBD company profile, 2016" },
+    "service": "sonderanlagenbau",
+    "de": {
+      "category": "Wärmebehandlung",
+      "title": "Induktive Erwärmung simulieren",
+      "summary": "Temperaturfelder zeigen, wie sich die Wärme in zylindrischen Werkstücken verteilt.",
+      "alt": "Drei Simulationsmodelle mit farbig dargestellten Temperaturfeldern in zylindrischen Werkstücken",
+      "caption": "Simulierte Temperaturverteilungen bei induktiver Erwärmung",
+      "context": "Bei der induktiven Erwärmung kommt es darauf an, welches Temperaturfeld im Werkstück entsteht. Das KBD-Unternehmensprofil von 2016 zeigt ein Simulationsbeispiel für zylindrische Werkstücke.",
+      "approach": "Die farbigen Felder machen Temperaturunterschiede im Querschnitt sichtbar. Mit solchen Simulationen lassen sich Prozessvarianten vergleichen und gezielte Versuche zur Auslegung vorbereiten."
+    },
+    "en": {
+      "category": "Heat treatment",
+      "title": "Simulating induction heating",
+      "summary": "Temperature fields show how heat is distributed within cylindrical workpieces.",
+      "alt": "Three simulation models showing colour-coded temperature fields inside cylindrical workpieces",
+      "caption": "Simulated temperature distributions in induction heating",
+      "context": "The temperature distribution inside the workpiece is a key question in induction heating. The 2016 KBD company profile presents a simulation example for cylindrical workpieces.",
+      "approach": "The colour fields show temperature differences across the section. Simulations like these help compare process options and plan physical trials for the equipment design."
+    }
+  },
+  {
+    "slug": "steuerungstechnik",
+    "image": { "name": "steuerung", "widths": [480, 640], "height": 844 },
+    "source": { "de": "KBD-Unternehmensprofil, 2016", "en": "KBD company profile, 2016" },
+    "service": "retrofit",
+    "de": {
+      "category": "Steuerungstechnik",
+      "title": "Antriebe und Steuerung abstimmen",
+      "summary": "Ein Beispiel aus der Funktionsentwicklung zeigt, warum Antriebe und Steuerung gemeinsam betrachtet werden.",
+      "alt": "Detail eines Schaltschranks mit Antriebsreglern und violetten Leitungen",
+      "caption": "Antriebsregler als Beispiel für die Funktionsentwicklung",
+      "context": "Wenn Antriebe oder Steuerungskomponenten veralten, muss der Umbau zur vorhandenen Mechanik und zu den Prozessabläufen passen. Das KBD-Profil zeigt die Funktionsentwicklung am Beispiel einer elektrischen Ausrüstung.",
+      "approach": "Für einen Retrofit werden die vorhandenen Schnittstellen aufgenommen und die neuen Komponenten darauf abgestimmt. Funktionsprüfungen der Steuerung und Tests bei der Inbetriebnahme sichern die Integration in den laufenden Prozess ab."
+    },
+    "en": {
+      "category": "Industrial controls",
+      "title": "Coordinating drives and controls",
+      "summary": "A functional development example illustrates why drives and controls are considered together.",
+      "alt": "Control cabinet detail showing drive controllers and violet cabling",
+      "caption": "Drive controllers illustrating functional development",
+      "context": "When drives or control components age, the upgrade needs to fit the existing mechanics and process sequences. The KBD profile illustrates functional development with an example of electrical equipment.",
+      "approach": "For a retrofit, the existing interfaces are documented and new components matched to them. Functional checks and commissioning tests support integration into the production process."
+    }
+  }
+]
