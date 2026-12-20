@@ -18,6 +18,7 @@ if (!["http:", "https:"].includes(siteBase.protocol) || siteBase.username || sit
 }
 if (!siteBase.pathname.endsWith("/")) siteBase.pathname += "/";
 const copy = { de, en };
+const serviceIcons = new Set(Object.values(copy).flatMap(({ services }) => services.items.map(({ icon }) => icon)));
 const projects = JSON.parse(await readFile(new URL("../src/content/projects.json", import.meta.url), "utf8"));
 const fileNamePattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const projectText = ["category", "title", "summary", "alt", "caption", "context", "approach"];
@@ -98,7 +99,8 @@ async function validateProjects() {
 await Promise.all([
   validateProjects(),
   ...Object.entries(media).map(([label, image]) => validateImage(image, label)),
-  ...[stylesheet, "js/navigation.js", "fonts/jost-latin.woff2", "fonts/OFL-Jost.txt", "images/signet.svg"].map(validateAsset),
+  ...[...serviceIcons].map((icon) => validateAsset(`icons/${icon}.png`)),
+  ...[stylesheet, "js/navigation.js", "fonts/jost-latin.woff2", "fonts/OFL-Jost.txt", "images/signet.svg", "icons/LICENSE-Lucide.txt"].map(validateAsset),
 ]);
 const stylesheetVersion = createHash("sha256")
   .update(await readFile(join(assets, "assets", stylesheet)))

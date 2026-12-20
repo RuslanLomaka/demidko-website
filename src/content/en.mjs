@@ -40,19 +40,19 @@ export default {
     exampleLink: "Application example",
     items: [
       {
-        id: "sonderanlagenbau", icon: "cube", title: "Special-purpose machinery",
+        id: "sonderanlagenbau", icon: "factory", title: "Special-purpose machinery",
         summary: "Machines and assemblies built around your process, materials and production requirements.",
         detail: "We clarify requirements, interfaces and installation conditions to develop suitable equipment concepts. Mechanical design, electrical equipment and safety systems are planned together.",
         points: ["Feasibility studies and cost-benefit assessments", "Mechanical and electrical design", "Integration and commissioning, with support for conformity assessment"],
       },
       {
-        id: "automatisierung", icon: "circuit", title: "Automation",
+        id: "automatisierung", icon: "workflow", title: "Automation",
         summary: "Controls, material flow and production steps designed to work together.",
         detail: "We automate transport, handling and manufacturing steps. We design the interfaces between drives, sensors and PLCs and test critical sequences before commissioning.",
         points: ["PLC programming and drive technology", "Intralogistics, handling, assembly and testing", "Integration of heating, cooling, cleaning or packaging"],
       },
       {
-        id: "retrofit", icon: "retrofit", title: "Retrofit",
+        id: "retrofit", icon: "wrench", title: "Retrofit",
         summary: "Keep existing equipment in service with updated controls, drives and cabinets.",
         detail: "We survey existing equipment and plan suitable upgrades. We coordinate mechanics, controls and electrical equipment so that new components fit the current production process.",
         points: ["Control cabinet refurbishment and electrical upgrades", "PLC migration and software testing", "Drive system upgrades up to 25,000 Nm"],

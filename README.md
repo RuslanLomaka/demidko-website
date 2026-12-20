@@ -39,6 +39,8 @@ Die [ursprüngliche Website](https://ingenieure-koeln.com/index.html), ihre [Lei
 
 Das Layout greift die große Projektfotografie und das klare Raster des [sbp-Relaunchs](https://yearning.de/projekt/sbp-website-relaunch/) und die kompakte B2B-Leistungsnavigation des [Bremetz-Entwurfs](https://foldnow.studio/en/project/bremetz-industrial-website/) auf. Die PDF nutzt DTL Nobel T. Die Website verwendet den geometrisch verwandten freien Jost, lokal eingebunden mit der mitgelieferten SIL Open Font License.
 
+Die Leistungssymbole stammen aus [Lucide](https://lucide.dev/icons/). Die Lizenz liegt bei den Icon-Dateien.
+
 Die Kontaktseite verlinkt auf E-Mail und Telefon. Der Kartenlink öffnet die Adresssuche von OpenStreetMap. Vor der Veröffentlichung den Entwurf der Datenschutzhinweise anhand des tatsächlichen Hosting- und E-Mail-Betriebs ergänzen. Dazu gehören die beteiligten Dienstleister und Empfänger, der Umgang mit Serverprotokollen, etwaige Drittlandübermittlungen und die Speicherfristen oder deren Kriterien. Anbieter- und Bildangaben vom Büro freigeben lassen und bei Bedarf berufsbezogene Pflichtangaben ergänzen.
 
 ## Späterer Redaktionsablauf

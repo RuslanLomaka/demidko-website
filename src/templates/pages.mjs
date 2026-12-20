@@ -42,7 +42,7 @@ export function home(ctx) {
   const { home: copy, labels, services } = ctx.copy;
   const cards = services.items.map((service) => `<article class="service-card">
     <a class="service-card__link" href="${ctx.route("services")}#${service.id}">
-      <span class="service-icon service-icon--${service.icon}" aria-hidden="true"><i></i><b></b></span>
+      <span class="service-icon service-icon--${service.icon}" aria-hidden="true"></span>
       <h3>${e(service.title)} ${arrow}</h3>
       <p>${e(service.summary)}</p>
     </a>

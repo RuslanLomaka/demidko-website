@@ -201,14 +201,26 @@ h3 { font-size: clamp(1.45rem, 2.2vw, 2rem); }
 .project-card h2 { font-size: clamp(1.45rem, 2.2vw, 2rem); }
 .service-card h3 .arrow, .project-card :is(h2, h3) .arrow { color: var(--blue); font-size: .78em; padding-top: .16em; }
 .service-card p { margin-top: .8rem; color: var(--muted); }
-.service-icon { position: relative; width: 2.5rem; height: 2.5rem; display: block; margin-bottom: 1.4rem; color: var(--blue); }
-.service-icon i, .service-icon b { position: absolute; display: block; border: 1.5px solid currentColor; }
-.service-icon--cube i, .service-icon--cube b { width: 1.48rem; height: 1.48rem; top: .38rem; left: .38rem; transform: rotate(30deg) skewY(-6deg); }
-.service-icon--cube b { top: .69rem; left: .68rem; background: var(--paper); }
-.service-icon--circuit i { width: 1.35rem; height: 1.35rem; left: .57rem; top: .57rem; box-shadow: inset 0 0 0 3px var(--paper); background: var(--blue); }
-.service-icon--circuit b { width: 1.85rem; height: 1.85rem; top: .32rem; left: .32rem; border-style: dotted; }
-.service-icon--retrofit i, .service-icon--retrofit b { width: 1.8rem; height: 1.8rem; top: .35rem; left: .35rem; border-radius: 100%; border-right-color: transparent; transform: rotate(-24deg); }
-.service-icon--retrofit b { width: .55rem; height: .55rem; border-radius: 0; border-top: 0; top: .57rem; left: 1.89rem; border-left: 0; border-right-color: currentColor; transform: rotate(15deg); }
+.service-icon {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  margin-bottom: 1.15rem;
+  border: 1px solid var(--rule);
+  color: var(--blue);
+  background: var(--blue-wash);
+}
+.service-icon::before {
+  width: 1.75rem;
+  height: 1.75rem;
+  content: "";
+  background: currentColor;
+  mask: var(--service-symbol) center / contain no-repeat;
+}
+.service-icon--factory { --service-symbol: url("../icons/factory.png"); }
+.service-icon--workflow { --service-symbol: url("../icons/workflow.png"); }
+.service-icon--wrench { --service-symbol: url("../icons/wrench.png"); }
 
 .section--projects { background: var(--blue-wash); }
 .project-card { background: var(--surface); min-width: 0; }

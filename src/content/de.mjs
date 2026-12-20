@@ -40,19 +40,19 @@ export default {
     exampleLink: "Praxisbeispiel",
     items: [
       {
-        id: "sonderanlagenbau", icon: "cube", title: "Sonderanlagenbau",
+        id: "sonderanlagenbau", icon: "factory", title: "Sonderanlagenbau",
         summary: "Neue Maschinen und Baugruppen, abgestimmt auf Ihren Prozess, Ihr Material und Ihre Fertigung.",
         detail: "Wir klären Anforderungen, Schnittstellen und Aufstellbedingungen und entwickeln daraus geeignete Anlagenkonzepte. Mechanische Konstruktion, elektrische Ausrüstung und Sicherheitstechnik werden gemeinsam geplant.",
         points: ["Machbarkeitsstudien und Wirtschaftlichkeitsbetrachtungen", "Mechanische und elektrische Konstruktion", "Integration und Inbetriebnahme sowie Unterstützung bei der Konformitätsbewertung"],
       },
       {
-        id: "automatisierung", icon: "circuit", title: "Automatisierung",
+        id: "automatisierung", icon: "workflow", title: "Automatisierung",
         summary: "Steuerung, Materialfluss und Prozessschritte aufeinander abstimmen.",
         detail: "Wir automatisieren Transport-, Handhabungs- und Fertigungsschritte. Dazu legen wir Schnittstellen zwischen Antrieben, Sensorik und SPS aus und erproben kritische Abläufe vor der Inbetriebnahme.",
         points: ["SPS-Programmierung und Antriebstechnik", "Intralogistik, Handling, Montage und Prüfung", "Integration von Erhitzung, Kühlung, Reinigung oder Verpackung"],
       },
       {
-        id: "retrofit", icon: "retrofit", title: "Retrofit",
+        id: "retrofit", icon: "wrench", title: "Retrofit",
         summary: "Bestehende Anlagen durch neue Steuerungen, Antriebe und Schaltschränke weiter nutzen.",
         detail: "Wir erfassen den Bestand und planen passende Umbauten für Maschinen und Anlagen. Mechanik, Steuerung und elektrische Ausrüstung werden so aufeinander abgestimmt, dass sich modernisierte Komponenten in den vorhandenen Prozess integrieren lassen.",
         points: ["Schaltschrankumbau und Anpassung der elektrischen Ausrüstung", "Migration von SPS-Komponenten und Prüfung der Software", "Modernisierung von Antriebssystemen bis 25.000 Nm"],
